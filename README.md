@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/automatic-isolating-blocks. This repository is kept as a read-only archive.
+
 # Isolating blocks by linear programming, with a periodic orbit of the Lorenz system
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
